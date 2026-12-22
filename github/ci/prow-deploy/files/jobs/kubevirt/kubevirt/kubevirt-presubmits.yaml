@@ -2168,6 +2168,8 @@ presubmits:
           value: kind-1.35-sig-compute-parallel-wg-mshv-amd64
         - name: KUBEVIRT_FUNC_TEST_GINKGO_TIMEOUT
           value: "8h"
+        - name: KUBEVIRT_DEPLOY_NP
+          value: false
         image: quay.io/kubevirtci/bootstrap:v20260908-8ec231b
         resources:
           requests:
